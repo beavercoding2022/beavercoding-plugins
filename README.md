@@ -4,6 +4,11 @@ Claude Code용 위임 구조 플러그인. 사용자는 비서와만 대화한�
 
 Claude Code 기본 기능(하위 에이전트, 스킬, 플러그인, worktree)만 사용한다. 훅은 쓰지 않는다. 외부 프로그램은 병합 스크립트 실행용 Node.js와 git만 필요하다.
 
+## 이 저장소의 플러그인
+
+- **beaver-team**: 이 문서가 설명하는 위임 구조 플러그인.
+- **nonstop-run**: 긴 작업을 중단 없이 끝까지 수행하는 스킬(시험 단계). 설명은 [plugins/nonstop-run/README.md](plugins/nonstop-run/README.md)에 있다.
+
 ## 구조
 
 ```

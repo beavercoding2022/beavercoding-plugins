@@ -9,6 +9,11 @@
       "name": "beaver-team",
       "source": "./plugins/beaver-team",
       "description": "대표 → 비서 → 플래너 → 리더 위임 구조. Sonnet 비서가 대화를 정리하고, 플래너가 업무 등급에 맞는 모델로 설계하며, 역할들이 git worktree에서 동시에 일하고, 비서가 병합 스크립트로 검증한 뒤 결과를 병합한다. 훅을 쓰지 않는다."
+    },
+    {
+      "name": "nonstop-run",
+      "source": "./plugins/nonstop-run",
+      "description": "밤샘처럼 긴 작업을 중단 없이 끝까지 수행하는 스킬. 시작할 때 질문과 중단 위험을 한 번에 모아 보고하고, 이후에는 완료 기준을 검증할 때까지 멈추지 않는다. 시험 단계. 훅은 선택 사항이다."
     }
   ]
 }

@@ -18,6 +18,6 @@ jobs:
         with:
           node-version: 22
       - name: JSON 형식 확인
-        run: node -e "for (const f of ['.claude-plugin/marketplace.json','plugins/beaver-team/.claude-plugin/plugin.json','plugins/beaver-team/skills/init/templates/ops/team.json']) JSON.parse(require('fs').readFileSync(f,'utf8'))"
+        run: node -e "for (const f of ['.claude-plugin/marketplace.json','plugins/beaver-team/.claude-plugin/plugin.json','plugins/nonstop-run/.claude-plugin/plugin.json','plugins/beaver-team/skills/init/templates/ops/team.json']) JSON.parse(require('fs').readFileSync(f,'utf8'))"
       - name: 병합 스크립트 테스트
         run: node --test "tests/*.test.mjs"
