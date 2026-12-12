@@ -1,0 +1,11 @@
+{
+  "name": "nonstop-run",
+  "description": "밤샘처럼 긴 작업을 중단 없이 끝까지 수행하는 스킬. 시작할 때 질문과 중단 위험을 한 번에 모아 보고하고, 이후에는 완료 기준을 검증할 때까지 멈추지 않는다. 훅은 선택 사항이며 기본으로 등록하지 않는다.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": {
+    "name": "BeaverCoding",
+    "url": "https://beavercoding.net"
+  },
+  "repository": "https://github.com/orlein/beavercoding-plugins"
+}
